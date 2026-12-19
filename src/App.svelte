@@ -18,7 +18,7 @@
     },
     {
       period: '2017 - 2019',
-      title: 'Cryptocurrency exchange',
+      title: 'Frontend consultant',
       description:
         'Architected and built a real-time React frontend as the sole frontend developer, shipping a well-optimized PWA for both desktop and mobile.',
     },
